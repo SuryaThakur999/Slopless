@@ -1,9 +1,4 @@
 <p align="center">
-  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-before-after.gif" alt="Siesta homestay website: a typical AI first draft, then the live site" width="100%" /></a>
-</p>
-<p align="center"><sub><em>my own homestay site: a typical AI first draft, then the live site</em></sub></p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg">
     <img src="assets/logo-on-light.svg" alt="Slopless logo" width="72" height="72">
@@ -21,7 +16,13 @@
   <img alt="No API keys" src="https://img.shields.io/badge/no%20API%20keys-%E2%9C%93-5b5bd6?style=flat">
 </p>
 
-<p align="center"><sub><a href="#two-honest-things-up-front">Honest limits</a> · <a href="#quick-start">Quick start</a> · <a href="#let-claude-do-it">Let Claude do it</a> · <a href="#install-the-skill">Install</a> · <a href="#the-five-roles">Roles</a> · <a href="#what-it-catches">What it catches</a> · <a href="#a-real-site">Real site</a> · <a href="#scanner-demo-on-a-made-up-page">Demo</a> · <a href="#license">License</a></sub></p>
+<p align="center"><sub><a href="#quick-start">Quick start</a> · <a href="#how-it-works">How it works</a> · <a href="#showcase">Showcase</a> · <a href="#two-honest-things-up-front">Honest limits</a> · <a href="#let-claude-do-it">Let Claude do it</a> · <a href="#install-the-skill">Install</a> · <a href="#the-five-roles">Roles</a> · <a href="#what-it-catches">What it catches</a> · <a href="#license">License</a></sub></p>
+
+<p align="center">
+  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-before-after.gif" alt="Siesta homestay website: a typical AI first draft, then the live site" width="100%" /></a>
+</p>
+<p align="center"><sub><em>my own homestay site: a typical AI first draft, then the live site. Click for the 16-second 1080p video.</em></sub></p>
+
 
 Slopless is three things in one folder:
 
@@ -30,11 +31,6 @@ Slopless is three things in one folder:
 3. **A skill** (`skills/slopless/`, one folder that installs on its own) with references for tokens, signs and a checklist.
 
 It needs no API key, no model and no network. The agents are instructions. The scanner is plain Node.
-
-## Two honest things up front
-
-- **The scanner finds tells. It cannot prove a page is well designed.** A page can score 0 and still be dull or hard to use. Rules UI12 to UI18 check a floor (contrast, tiny text, sprawl, motion, focus). Hierarchy, rhythm and taste are scored by the Checker's rubric and need a human look. It also never judges whether an AI wrote something.
-- **The roles are instructions, not a service.** Nothing runs them for you. The result depends on the model that follows them. One agent playing all five roles works, but the separation between editing and checking is weaker than with separate agents.
 
 ## Quick start
 
@@ -53,6 +49,77 @@ Needs Node 18 or newer. Tested on Node 18, 20 and 22.
 Scans `.html .htm .css .scss .jsx .tsx .vue .svelte .md .mdx .txt`. JSX and TSX are best effort: text in `{...}` expressions is skipped. Copy rules do not run on `.css` and `.scss`. In Markdown, fenced code, blockquotes and inline code are not judged.
 
 Exit codes: `0` ok, `1` a finding at or above `--fail-on`, `2` a usage error (bad flag, missing path, nothing to scan). A gate that cannot run fails loudly and never passes by accident.
+
+## How it works
+
+Four steps. The scanner does step 1 and the first half of step 4 on its own. The agents do the rest.
+
+**1. Scan.** The scanner reads your files and lists every tell with its line, severity and a fix. This is real output on the bakery page in `examples/`:
+
+```text
+$ node bin/slopless.mjs scan examples/before.html
+examples/before.html
+     8  high   UI01 hue-gradient: linear-gradient(135deg, #1a0b3b 0%, #3b1a7a 50%, #7a1a6b 100%)
+        fix: One neutral surface. Accent only where it carries meaning.
+    11  high   UI02 gradient-text: background-clip: text
+        fix: Solid primary text colour. Hierarchy from size, not paint.
+    14  high   UI03 colored-glow: box-shadow: 0 0 24px rgba(168,85,247,.8)
+        fix: Depth from surface steps and a hairline border. Neutral small shadows on light themes.
+...
+slopless: 62 findings (17 high, 23 medium, 22 low), score 119
+```
+
+**2. Direction.** The Director reads the product and picks full, polish or none, then writes a five-line direction. You approve it before anything changes.
+
+**3. Fix.** The Fixer works through nine passes in order: spacing, colour, icons, copy, type, layout, details, visuals, motion. Claims it cannot verify come back to you as questions.
+
+**4. Check.** A different agent, or a fresh context, re-scans, renders 1280 and 390 px, compares with the original and scores a 12-point rubric. A failed check gets one more round.
+
+Copy goes through the same loop. This is `examples/before.md` and `examples/after.md`, the first lines of each:
+
+```text
+Before: Excited to share something big! Here's the thing: I spent six months building an
+        AI-powered tool that seamlessly streamlines invoicing.
+
+After:  I built a small tool that sends payment reminders for me. I used to chase four late
+        invoices a month by hand, about two hours each time.
+```
+
+The after text is written for a made-up example. In a real run the agents never add a number or claim you did not give them.
+
+## Showcase
+
+### A real site
+
+The film at the top is my own homestay site. The left side is a typical AI first draft: purple gradient, "Welcome to", emoji-style icon cards, invented testimonials. I rebuilt it from the site's real photos because the original first draft was not archived. The right side is the live site at siesta-shimla-views.surge.sh. Click it for the 16-second, 1080p video.
+
+<p align="center">
+  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-poster.png" alt="Siesta hero, AI first draft on the left and the live site on the right" width="70%" /></a>
+</p>
+
+### Scanner demo on a made-up page
+
+A synthetic demo, not a client: a fictional bakery page, before and after one Slopless run.
+
+| Before | After |
+|---|---|
+| ![before](proof/before-1280.png) | ![after](proof/after-1280.png) |
+
+```
+$ node bin/slopless.mjs compare examples/before.html examples/after.html
+before: 62 findings, score 119
+after:  0 findings, score 0
+drop:   100%
+```
+
+Mobile (390 px): [before](proof/before-390.png), [after](proof/after-390.png). The full scan is in `proof/scan-before.txt`, made with `node bin/slopless.mjs scan examples/before.html`.
+
+The copy works the same way. `examples/before.md` has 13 findings, `examples/after.md` has none.
+
+## Two honest things up front
+
+- **The scanner finds tells. It cannot prove a page is well designed.** A page can score 0 and still be dull or hard to use. Rules UI12 to UI18 check a floor (contrast, tiny text, sprawl, motion, focus). Hierarchy, rhythm and taste are scored by the Checker's rubric and need a human look. It also never judges whether an AI wrote something.
+- **The roles are instructions, not a service.** Nothing runs them for you. The result depends on the model that follows them. One agent playing all five roles works, but the separation between editing and checking is weaker than with separate agents.
 
 ## Let Claude do it
 
@@ -78,33 +145,6 @@ The folder `skills/slopless/` holds everything the skill needs: `SKILL.md`, `age
 - **Without installing.** Paste `agents/05-checker.md`, `references/checklist.md`, `references/copy-patterns.md` and the page into any chat and ask for a check. Without a scanner or renderer, the checker lists what it could not verify.
 
 After editing the sources, run `npm run build:skill`. A test fails when `skills/slopless/` drifts from them.
-
-## A real site
-
-The film at the top is my own homestay site. The left side is a typical AI first draft: purple gradient, "Welcome to", emoji-style icon cards, invented testimonials. I rebuilt it from the site's real photos because the original first draft was not archived. The right side is the live site at siesta-shimla-views.surge.sh. Click it for the 16-second, 1080p video.
-
-<p align="center">
-  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-poster.png" alt="Siesta hero, AI first draft on the left and the live site on the right" width="70%" /></a>
-</p>
-
-## Scanner demo on a made-up page
-
-A synthetic demo, not a client: a fictional bakery page, before and after one Slopless run.
-
-| Before | After |
-|---|---|
-| ![before](proof/before-1280.png) | ![after](proof/after-1280.png) |
-
-```
-$ node bin/slopless.mjs compare examples/before.html examples/after.html
-before: 62 findings, score 119
-after:  0 findings, score 0
-drop:   100%
-```
-
-Mobile (390 px): [before](proof/before-390.png), [after](proof/after-390.png). The full scan is in `proof/scan-before.txt`, made with `node bin/slopless.mjs scan examples/before.html`.
-
-The copy works the same way. `examples/before.md` has 13 findings, `examples/after.md` has none.
 
 ## The five roles
 
