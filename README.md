@@ -1,7 +1,7 @@
 <p align="center">
-  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-before-after.gif" alt="My own homestay website, earlier capture to a later version, with red boxes showing element sizes in pixels" width="100%" /></a>
+  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-before-after.gif" alt="Siesta homestay website: a typical AI first draft, then the live site" width="100%" /></a>
 </p>
-<p align="center"><sub><em>my own homestay site, earlier capture to a later version, red boxes show element sizes in px</em></sub></p>
+<p align="center"><sub><em>my own homestay site: a typical AI first draft, then the live site</em></sub></p>
 
 <p align="center">
   <picture>
@@ -81,10 +81,10 @@ After editing the sources, run `npm run build:skill`. A test fails when `skills/
 
 ## A real site
 
-The film at the top is my own homestay site, from an earlier capture to a later version. The red boxes show element sizes in pixels. Click it for the 11-second video.
+The film at the top is my own homestay site. The left side is a typical AI first draft: purple gradient, "Welcome to", emoji-style icon cards, invented testimonials. I rebuilt it from the site's real photos because the original first draft was not archived. The right side is the live site at siesta-shimla-views.surge.sh. Click it for the 16-second, 1080p video.
 
 <p align="center">
-  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-poster.png" alt="Still from the film: the homestay site with red boxes showing element sizes" width="70%" /></a>
+  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-poster.png" alt="Siesta hero, AI first draft on the left and the live site on the right" width="70%" /></a>
 </p>
 
 ## Scanner demo on a made-up page
