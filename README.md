@@ -89,9 +89,9 @@ The after text is written for a made-up example. In a real run the agents never 
 
 ## Showcase
 
-### My site: annotated measurements and clean views
+### My site: measurement walkthrough
 
-The top video is a screen recording of my Siesta Homestay site. It moves between the same site with measurement overlays and clean page views. This is a measurement walkthrough, not a before-and-after redesign. The images below are representative overlay frames from the video, shown at full width so the on-screen labels remain legible.
+The top video is a screen recording of my Siesta Homestay site. It moves between the same site with measurement overlays and clean page views. This is a measurement walkthrough, not a before-and-after redesign. The images below are representative measurement-overlay frames from the video (the clean views appear only in the video), shown at full width so the on-screen labels remain legible.
 
 #### Hero and room imagery
 
@@ -121,6 +121,7 @@ These are the pixel labels shown on screen in the recording, not measurements in
 | Booking form | 1207 × 390 px |
 | Check-in date field | 380 × 40 px |
 | Booking controls + CTA block | 533 × 105 px |
+
 The supplied video is 1152 × 720 pixels at 60 fps and about 15 seconds long. The static images are representative frames extracted from it. They show which element the overlay labels refer to; they are not claims that every page state has the same dimensions.
 
 
