@@ -91,14 +91,19 @@ The after text is written for a made-up example. In a real run the agents never 
 
 ### My site: annotated measurements and clean views
 
-The top video is a screen recording of my Siesta Homestay site. It shows the same live page first with dimension overlays and then in clean views. It is not a before-and-after redesign. The stills below are frames from that recording, paired as measurement overlay vs clean view so the figures are readable without playing the video.
+The top video is a screen recording of my Siesta Homestay site. It moves between the same site with measurement overlays and clean page views. This is a measurement walkthrough, not a before-and-after redesign. The images below are representative overlay frames from the video, shown at full width so the on-screen labels remain legible.
 
-| Measurement overlay | Clean view from the same recording |
-|---|---|
-| ![Hero area with dimension overlays](assets/siesta-dimensions-hero-annotated.png) | ![Hero area without measurement overlays](assets/siesta-dimensions-hero-clean.png) |
-| ![Room cards with measurement overlays](assets/siesta-dimensions-room-cards-annotated.png) | ![Room cards without measurement overlays](assets/siesta-dimensions-room-cards-clean.png) |
-| ![Room details with measurement overlays](assets/siesta-dimensions-room-details-annotated.png) | ![Room details without measurement overlays](assets/siesta-dimensions-room-details-clean.png) |
-| ![Booking section with measurement overlays](assets/siesta-dimensions-booking-annotated.png) | ![Booking section without measurement overlays](assets/siesta-dimensions-booking-clean.png) |
+#### Hero and room imagery
+
+<p align="center"><img src="assets/siesta-dimensions-hero-annotated.png" alt="Siesta page hero image mosaic outlined with its 1040 × 320 px measurement label" width="100%" /></p>
+
+<p align="center"><img src="assets/siesta-dimensions-room-cards-annotated.png" alt="Two room-card images outlined and labeled 424 × 330 px and 423 × 330 px" width="100%" /></p>
+
+#### Room details and booking controls
+
+<p align="center"><img src="assets/siesta-dimensions-room-details-annotated.png" alt="Room details panels outlined with measurement labels" width="100%" /></p>
+
+<p align="center"><img src="assets/siesta-dimensions-booking-annotated.png" alt="Booking form outlined with its on-screen measurement label" width="100%" /></p>
 
 ### Dimensions visible in the video
 
