@@ -1,0 +1,902 @@
+
+> slopless@1.1.0 test
+> node --test test/*.test.mjs
+
+TAP version 13
+# Subtest: UI01 flags slop
+ok 1 - UI01 flags slop
+  ---
+  duration_ms: 6.27826
+  type: 'test'
+  ...
+# Subtest: UI01 passes clean input
+ok 2 - UI01 passes clean input
+  ---
+  duration_ms: 1.181962
+  type: 'test'
+  ...
+# Subtest: UI02 flags slop
+ok 3 - UI02 flags slop
+  ---
+  duration_ms: 0.446126
+  type: 'test'
+  ...
+# Subtest: UI02 passes clean input
+ok 4 - UI02 passes clean input
+  ---
+  duration_ms: 0.392149
+  type: 'test'
+  ...
+# Subtest: UI03 flags slop
+ok 5 - UI03 flags slop
+  ---
+  duration_ms: 0.550973
+  type: 'test'
+  ...
+# Subtest: UI03 passes clean input
+ok 6 - UI03 passes clean input
+  ---
+  duration_ms: 0.316893
+  type: 'test'
+  ...
+# Subtest: UI04 flags slop
+ok 7 - UI04 flags slop
+  ---
+  duration_ms: 0.268035
+  type: 'test'
+  ...
+# Subtest: UI04 passes clean input
+ok 8 - UI04 passes clean input
+  ---
+  duration_ms: 0.278745
+  type: 'test'
+  ...
+# Subtest: UI05 flags slop
+ok 9 - UI05 flags slop
+  ---
+  duration_ms: 6.132326
+  type: 'test'
+  ...
+# Subtest: UI05 passes clean input
+ok 10 - UI05 passes clean input
+  ---
+  duration_ms: 2.880717
+  type: 'test'
+  ...
+# Subtest: UI06 flags slop
+ok 11 - UI06 flags slop
+  ---
+  duration_ms: 0.23587
+  type: 'test'
+  ...
+# Subtest: UI06 passes clean input
+ok 12 - UI06 passes clean input
+  ---
+  duration_ms: 0.122141
+  type: 'test'
+  ...
+# Subtest: UI07 flags slop
+ok 13 - UI07 flags slop
+  ---
+  duration_ms: 0.111968
+  type: 'test'
+  ...
+# Subtest: UI07 passes clean input
+ok 14 - UI07 passes clean input
+  ---
+  duration_ms: 0.090521
+  type: 'test'
+  ...
+# Subtest: UI08 flags slop
+ok 15 - UI08 flags slop
+  ---
+  duration_ms: 0.170097
+  type: 'test'
+  ...
+# Subtest: UI08 passes clean input
+ok 16 - UI08 passes clean input
+  ---
+  duration_ms: 0.19992
+  type: 'test'
+  ...
+# Subtest: UI09 flags slop
+ok 17 - UI09 flags slop
+  ---
+  duration_ms: 5.239365
+  type: 'test'
+  ...
+# Subtest: UI09 passes clean input
+ok 18 - UI09 passes clean input
+  ---
+  duration_ms: 0.186735
+  type: 'test'
+  ...
+# Subtest: UI10 flags slop
+ok 19 - UI10 flags slop
+  ---
+  duration_ms: 0.326936
+  type: 'test'
+  ...
+# Subtest: UI10 passes clean input
+ok 20 - UI10 passes clean input
+  ---
+  duration_ms: 0.143644
+  type: 'test'
+  ...
+# Subtest: UI11 flags slop
+ok 21 - UI11 flags slop
+  ---
+  duration_ms: 0.877126
+  type: 'test'
+  ...
+# Subtest: UI11 passes clean input
+ok 22 - UI11 passes clean input
+  ---
+  duration_ms: 0.173588
+  type: 'test'
+  ...
+# Subtest: UI12 flags slop
+ok 23 - UI12 flags slop
+  ---
+  duration_ms: 0.341776
+  type: 'test'
+  ...
+# Subtest: UI12 passes clean input
+ok 24 - UI12 passes clean input
+  ---
+  duration_ms: 0.163155
+  type: 'test'
+  ...
+# Subtest: UI13 flags slop
+ok 25 - UI13 flags slop
+  ---
+  duration_ms: 0.104866
+  type: 'test'
+  ...
+# Subtest: UI13 passes clean input
+ok 26 - UI13 passes clean input
+  ---
+  duration_ms: 0.090445
+  type: 'test'
+  ...
+# Subtest: UI14 flags slop
+ok 27 - UI14 flags slop
+  ---
+  duration_ms: 0.160565
+  type: 'test'
+  ...
+# Subtest: UI14 passes clean input
+ok 28 - UI14 passes clean input
+  ---
+  duration_ms: 0.087745
+  type: 'test'
+  ...
+# Subtest: UI15 flags slop
+ok 29 - UI15 flags slop
+  ---
+  duration_ms: 0.106078
+  type: 'test'
+  ...
+# Subtest: UI15 passes clean input
+ok 30 - UI15 passes clean input
+  ---
+  duration_ms: 0.077992
+  type: 'test'
+  ...
+# Subtest: UI16 flags slop
+ok 31 - UI16 flags slop
+  ---
+  duration_ms: 0.248252
+  type: 'test'
+  ...
+# Subtest: UI16 passes clean input
+ok 32 - UI16 passes clean input
+  ---
+  duration_ms: 0.106877
+  type: 'test'
+  ...
+# Subtest: UI17 flags slop
+ok 33 - UI17 flags slop
+  ---
+  duration_ms: 0.111755
+  type: 'test'
+  ...
+# Subtest: UI17 passes clean input
+ok 34 - UI17 passes clean input
+  ---
+  duration_ms: 0.099282
+  type: 'test'
+  ...
+# Subtest: UI18 flags slop
+ok 35 - UI18 flags slop
+  ---
+  duration_ms: 0.169286
+  type: 'test'
+  ...
+# Subtest: UI18 passes clean input
+ok 36 - UI18 passes clean input
+  ---
+  duration_ms: 0.149566
+  type: 'test'
+  ...
+# Subtest: CP01 flags slop
+ok 37 - CP01 flags slop
+  ---
+  duration_ms: 0.130708
+  type: 'test'
+  ...
+# Subtest: CP01 passes clean input
+ok 38 - CP01 passes clean input
+  ---
+  duration_ms: 0.21471
+  type: 'test'
+  ...
+# Subtest: CP02 flags slop
+ok 39 - CP02 flags slop
+  ---
+  duration_ms: 0.14632
+  type: 'test'
+  ...
+# Subtest: CP02 passes clean input
+ok 40 - CP02 passes clean input
+  ---
+  duration_ms: 0.127754
+  type: 'test'
+  ...
+# Subtest: CP03 flags slop
+ok 41 - CP03 flags slop
+  ---
+  duration_ms: 0.117942
+  type: 'test'
+  ...
+# Subtest: CP03 passes clean input
+ok 42 - CP03 passes clean input
+  ---
+  duration_ms: 0.107333
+  type: 'test'
+  ...
+# Subtest: CP04 flags slop
+ok 43 - CP04 flags slop
+  ---
+  duration_ms: 0.110289
+  type: 'test'
+  ...
+# Subtest: CP04 passes clean input
+ok 44 - CP04 passes clean input
+  ---
+  duration_ms: 0.1094
+  type: 'test'
+  ...
+# Subtest: CP05 flags slop
+ok 45 - CP05 flags slop
+  ---
+  duration_ms: 0.113901
+  type: 'test'
+  ...
+# Subtest: CP05 passes clean input
+ok 46 - CP05 passes clean input
+  ---
+  duration_ms: 0.103925
+  type: 'test'
+  ...
+# Subtest: CP06 flags slop
+ok 47 - CP06 flags slop
+  ---
+  duration_ms: 0.24244
+  type: 'test'
+  ...
+# Subtest: CP06 passes clean input
+ok 48 - CP06 passes clean input
+  ---
+  duration_ms: 0.130447
+  type: 'test'
+  ...
+# Subtest: CP07 flags slop
+ok 49 - CP07 flags slop
+  ---
+  duration_ms: 0.75772
+  type: 'test'
+  ...
+# Subtest: CP07 passes clean input
+ok 50 - CP07 passes clean input
+  ---
+  duration_ms: 0.179501
+  type: 'test'
+  ...
+# Subtest: CP08 flags slop
+ok 51 - CP08 flags slop
+  ---
+  duration_ms: 0.151855
+  type: 'test'
+  ...
+# Subtest: CP08 passes clean input
+ok 52 - CP08 passes clean input
+  ---
+  duration_ms: 0.140443
+  type: 'test'
+  ...
+# Subtest: CP09 flags slop
+ok 53 - CP09 flags slop
+  ---
+  duration_ms: 0.259059
+  type: 'test'
+  ...
+# Subtest: CP09 passes clean input
+ok 54 - CP09 passes clean input
+  ---
+  duration_ms: 0.136932
+  type: 'test'
+  ...
+# Subtest: CP10 flags slop
+ok 55 - CP10 flags slop
+  ---
+  duration_ms: 2.523487
+  type: 'test'
+  ...
+# Subtest: CP10 passes clean input
+ok 56 - CP10 passes clean input
+  ---
+  duration_ms: 0.147036
+  type: 'test'
+  ...
+# Subtest: CP11 flags slop
+ok 57 - CP11 flags slop
+  ---
+  duration_ms: 0.16374
+  type: 'test'
+  ...
+# Subtest: CP11 passes clean input
+ok 58 - CP11 passes clean input
+  ---
+  duration_ms: 0.170992
+  type: 'test'
+  ...
+# Subtest: CP12 flags slop
+ok 59 - CP12 flags slop
+  ---
+  duration_ms: 0.165187
+  type: 'test'
+  ...
+# Subtest: CP12 passes clean input
+ok 60 - CP12 passes clean input
+  ---
+  duration_ms: 0.163761
+  type: 'test'
+  ...
+# Subtest: CP13 flags slop
+ok 61 - CP13 flags slop
+  ---
+  duration_ms: 0.133764
+  type: 'test'
+  ...
+# Subtest: CP13 passes clean input
+ok 62 - CP13 passes clean input
+  ---
+  duration_ms: 0.109328
+  type: 'test'
+  ...
+# Subtest: CP14 flags slop
+ok 63 - CP14 flags slop
+  ---
+  duration_ms: 0.373886
+  type: 'test'
+  ...
+# Subtest: CP14 passes clean input
+ok 64 - CP14 passes clean input
+  ---
+  duration_ms: 0.132858
+  type: 'test'
+  ...
+# Subtest: CP15 flags slop
+ok 65 - CP15 flags slop
+  ---
+  duration_ms: 0.124811
+  type: 'test'
+  ...
+# Subtest: CP15 passes clean input
+ok 66 - CP15 passes clean input
+  ---
+  duration_ms: 0.091437
+  type: 'test'
+  ...
+# Subtest: every rule has a fixture pair
+ok 67 - every rule has a fixture pair
+  ---
+  duration_ms: 0.191457
+  type: 'test'
+  ...
+# Subtest: abbreviation a.m. is not a label period
+ok 68 - abbreviation a.m. is not a label period
+  ---
+  duration_ms: 0.201533
+  type: 'test'
+  ...
+# Subtest: slopless-ignore silences one line
+ok 69 - slopless-ignore silences one line
+  ---
+  duration_ms: 0.194818
+  type: 'test'
+  ...
+# Subtest: markdown files get copy rules but no UI rules
+ok 70 - markdown files get copy rules but no UI rules
+  ---
+  duration_ms: 0.426504
+  type: 'test'
+  ...
+# Subtest: text in script and style tags is ignored by copy rules
+ok 71 - text in script and style tags is ignored by copy rules
+  ---
+  duration_ms: 0.11934
+  type: 'test'
+  ...
+# Subtest: example: before page is heavy slop, after page is clean
+ok 72 - example: before page is heavy slop, after page is clean
+  ---
+  duration_ms: 4.509753
+  type: 'test'
+  ...
+# Subtest: example: before post is flagged, after post is clean
+ok 73 - example: before post is flagged, after post is clean
+  ---
+  duration_ms: 0.841958
+  type: 'test'
+  ...
+# Subtest: cli: --fail-on exits 1 on slop and 0 on clean
+ok 74 - cli: --fail-on exits 1 on slop and 0 on clean
+  ---
+  duration_ms: 88.767169
+  type: 'test'
+  ...
+# Subtest: cli: json output parses and carries score
+ok 75 - cli: json output parses and carries score
+  ---
+  duration_ms: 50.394088
+  type: 'test'
+  ...
+# Subtest: cli: --ignore and --only work
+ok 76 - cli: --ignore and --only work
+  ---
+  duration_ms: 41.84758
+  type: 'test'
+  ...
+# Subtest: quotes, reviews, code and data-slopless=skip are not judged
+ok 77 - quotes, reviews, code and data-slopless=skip are not judged
+  ---
+  duration_ms: 0.384019
+  type: 'test'
+  ...
+# Subtest: arrows and typographic symbols are not emoji icons
+ok 78 - arrows and typographic symbols are not emoji icons
+  ---
+  duration_ms: 0.230637
+  type: 'test'
+  ...
+# Subtest: audit: entity mdash
+ok 79 - audit: entity mdash
+  ---
+  duration_ms: 0.174551
+  type: 'test'
+  ...
+# Subtest: audit: numeric mdash
+ok 80 - audit: numeric mdash
+  ---
+  duration_ms: 0.125425
+  type: 'test'
+  ...
+# Subtest: audit: hex mdash
+ok 81 - audit: hex mdash
+  ---
+  duration_ms: 0.567677
+  type: 'test'
+  ...
+# Subtest: audit: curly throat-clearing
+ok 82 - audit: curly throat-clearing
+  ---
+  duration_ms: 0.173474
+  type: 'test'
+  ...
+# Subtest: audit: curly faux insight
+ok 83 - audit: curly faux insight
+  ---
+  duration_ms: 0.102691
+  type: 'test'
+  ...
+# Subtest: audit: curly binary contrast
+ok 84 - audit: curly binary contrast
+  ---
+  duration_ms: 0.096809
+  type: 'test'
+  ...
+# Subtest: audit: entity apostrophe
+ok 85 - audit: entity apostrophe
+  ---
+  duration_ms: 0.101389
+  type: 'test'
+  ...
+# Subtest: audit: inflected hype: leveraging
+ok 86 - audit: inflected hype: leveraging
+  ---
+  duration_ms: 0.086062
+  type: 'test'
+  ...
+# Subtest: audit: inflected hype: streamlines
+ok 87 - audit: inflected hype: streamlines
+  ---
+  duration_ms: 0.133485
+  type: 'test'
+  ...
+# Subtest: audit: inflected hype: unlocked
+ok 88 - audit: inflected hype: unlocked
+  ---
+  duration_ms: 0.086605
+  type: 'test'
+  ...
+# Subtest: audit: new word: crucial
+ok 89 - audit: new word: crucial
+  ---
+  duration_ms: 0.082228
+  type: 'test'
+  ...
+# Subtest: audit: new word: vibrant
+ok 90 - audit: new word: vibrant
+  ---
+  duration_ms: 0.107307
+  type: 'test'
+  ...
+# Subtest: audit: new word: boasts
+ok 91 - audit: new word: boasts
+  ---
+  duration_ms: 0.09771
+  type: 'test'
+  ...
+# Subtest: audit: new word: showcasing
+ok 92 - audit: new word: showcasing
+  ---
+  duration_ms: 0.078139
+  type: 'test'
+  ...
+# Subtest: audit: harness is not hype
+ok 93 - audit: harness is not hype
+  ---
+  duration_ms: 0.076995
+  type: 'test'
+  ...
+# Subtest: audit: realm is not hype
+ok 94 - audit: realm is not hype
+  ---
+  duration_ms: 0.072091
+  type: 'test'
+  ...
+# Subtest: audit: plain magic is not hype
+ok 95 - audit: plain magic is not hype
+  ---
+  duration_ms: 0.074779
+  type: 'test'
+  ...
+# Subtest: audit: lighthouse is not hype
+ok 96 - audit: lighthouse is not hype
+  ---
+  duration_ms: 0.070784
+  type: 'test'
+  ...
+# Subtest: audit: css !important is not an exclamation
+ok 97 - audit: css !important is not an exclamation
+  ---
+  duration_ms: 0.092075
+  type: 'test'
+  ...
+# Subtest: audit: css selector magic is not copy
+ok 98 - audit: css selector magic is not copy
+  ---
+  duration_ms: 0.092394
+  type: 'test'
+  ...
+# Subtest: audit: tsx !x is not an exclamation
+ok 99 - audit: tsx !x is not an exclamation
+  ---
+  duration_ms: 0.10259
+  type: 'test'
+  ...
+# Subtest: audit: jsx expression is not copy
+ok 100 - audit: jsx expression is not copy
+  ---
+  duration_ms: 0.085213
+  type: 'test'
+  ...
+# Subtest: audit: md bullet exclamation
+ok 101 - audit: md bullet exclamation
+  ---
+  duration_ms: 0.084253
+  type: 'test'
+  ...
+# Subtest: audit: md heading exclamation
+ok 102 - audit: md heading exclamation
+  ---
+  duration_ms: 0.063143
+  type: 'test'
+  ...
+# Subtest: audit: md heading greeting
+ok 103 - audit: md heading greeting
+  ---
+  duration_ms: 0.059797
+  type: 'test'
+  ...
+# Subtest: audit: md list greeting
+ok 104 - audit: md list greeting
+  ---
+  duration_ms: 0.056191
+  type: 'test'
+  ...
+# Subtest: audit: md image syntax is not an exclamation
+ok 105 - audit: md image syntax is not an exclamation
+  ---
+  duration_ms: 0.043173
+  type: 'test'
+  ...
+# Subtest: audit: md fenced code is skipped
+ok 106 - audit: md fenced code is skipped
+  ---
+  duration_ms: 0.041456
+  type: 'test'
+  ...
+# Subtest: audit: md blockquote is skipped
+ok 107 - audit: md blockquote is skipped
+  ---
+  duration_ms: 0.03908
+  type: 'test'
+  ...
+# Subtest: audit: md inline code is skipped
+ok 108 - audit: md inline code is skipped
+  ---
+  duration_ms: 0.055944
+  type: 'test'
+  ...
+# Subtest: audit: md task list is not placeholder
+ok 109 - audit: md task list is not placeholder
+  ---
+  duration_ms: 0.050958
+  type: 'test'
+  ...
+# Subtest: audit: emoji in markdown post
+ok 110 - audit: emoji in markdown post
+  ---
+  duration_ms: 0.138592
+  type: 'test'
+  ...
+# Subtest: audit: no UI rules but UI05 on md
+ok 111 - audit: no UI rules but UI05 on md
+  ---
+  duration_ms: 0.105114
+  type: 'test'
+  ...
+# Subtest: audit: not about X but Y
+ok 112 - audit: not about X but Y
+  ---
+  duration_ms: 0.118492
+  type: 'test'
+  ...
+# Subtest: audit: isnt a X, its Y
+ok 113 - audit: isnt a X, its Y
+  ---
+  duration_ms: 0.088442
+  type: 'test'
+  ...
+# Subtest: audit: more than a X, its Y
+ok 114 - audit: more than a X, its Y
+  ---
+  duration_ms: 0.082332
+  type: 'test'
+  ...
+# Subtest: audit: join 3 friends is not a claim
+ok 115 - audit: join 3 friends is not a claim
+  ---
+  duration_ms: 0.073717
+  type: 'test'
+  ...
+# Subtest: audit: join 12,000 founders
+ok 116 - audit: join 12,000 founders
+  ---
+  duration_ms: 0.074076
+  type: 'test'
+  ...
+# Subtest: audit: trusted by thousands
+ok 117 - audit: trusted by thousands
+  ---
+  duration_ms: 0.075391
+  type: 'test'
+  ...
+# Subtest: audit: li period is not flagged
+ok 118 - audit: li period is not flagged
+  ---
+  duration_ms: 0.07471
+  type: 'test'
+  ...
+# Subtest: audit: nav New arrivals is not a hero pill
+ok 119 - audit: nav New arrivals is not a hero pill
+  ---
+  duration_ms: 0.068677
+  type: 'test'
+  ...
+# Subtest: audit: New York is not a hero pill
+ok 120 - audit: New York is not a hero pill
+  ---
+  duration_ms: 4.874986
+  type: 'test'
+  ...
+# Subtest: audit: pill New
+ok 121 - audit: pill New
+  ---
+  duration_ms: 0.130027
+  type: 'test'
+  ...
+# Subtest: audit: tailwind tracking before uppercase
+ok 122 - audit: tailwind tracking before uppercase
+  ---
+  duration_ms: 0.076957
+  type: 'test'
+  ...
+# Subtest: audit: inline style tracked uppercase
+ok 123 - audit: inline style tracked uppercase
+  ---
+  duration_ms: 0.099939
+  type: 'test'
+  ...
+# Subtest: audit: oklch purple gradient
+ok 124 - audit: oklch purple gradient
+  ---
+  duration_ms: 0.134489
+  type: 'test'
+  ...
+# Subtest: audit: named colour gradient
+ok 125 - audit: named colour gradient
+  ---
+  duration_ms: 0.094036
+  type: 'test'
+  ...
+# Subtest: audit: single-hue radial wash
+ok 126 - audit: single-hue radial wash
+  ---
+  duration_ms: 0.224186
+  type: 'test'
+  ...
+# Subtest: audit: neutral radial is fine
+ok 127 - audit: neutral radial is fine
+  ---
+  duration_ms: 0.152667
+  type: 'test'
+  ...
+# Subtest: audit: hero-quote class is our copy
+ok 128 - audit: hero-quote class is our copy
+  ---
+  duration_ms: 0.095125
+  type: 'test'
+  ...
+# Subtest: audit: review-banner class is our copy
+ok 129 - audit: review-banner class is our copy
+  ---
+  duration_ms: 0.530841
+  type: 'test'
+  ...
+# Subtest: audit: review-card class is skipped
+ok 130 - audit: review-card class is skipped
+  ---
+  duration_ms: 0.093143
+  type: 'test'
+  ...
+# Subtest: audit: css file gets no copy rules
+ok 131 - audit: css file gets no copy rules
+  ---
+  duration_ms: 0.078506
+  type: 'test'
+  ...
+# Subtest: audit: contrast on a gradient page is not judged
+ok 132 - audit: contrast on a gradient page is not judged
+  ---
+  duration_ms: 0.105745
+  type: 'test'
+  ...
+# Subtest: audit: contrast resolves custom properties
+ok 133 - audit: contrast resolves custom properties
+  ---
+  duration_ms: 0.108992
+  type: 'test'
+  ...
+# Subtest: audit: large text may be 3:1
+ok 134 - audit: large text may be 3:1
+  ---
+  duration_ms: 0.1381
+  type: 'test'
+  ...
+# Subtest: audit: rgba text composites on the page
+ok 135 - audit: rgba text composites on the page
+  ---
+  duration_ms: 0.161284
+  type: 'test'
+  ...
+# Subtest: audit: tailwind tiny text
+ok 136 - audit: tailwind tiny text
+  ---
+  duration_ms: 0.107081
+  type: 'test'
+  ...
+# Subtest: audit: reduced motion via tailwind
+ok 137 - audit: reduced motion via tailwind
+  ---
+  duration_ms: 0.108671
+  type: 'test'
+  ...
+# Subtest: audit: focus style via :focus box-shadow
+ok 138 - audit: focus style via :focus box-shadow
+  ---
+  duration_ms: 0.240464
+  type: 'test'
+  ...
+# Subtest: contrast math matches WCAG reference values
+ok 139 - contrast math matches WCAG reference values
+  ---
+  duration_ms: 0.072736
+  type: 'test'
+  ...
+# Subtest: ignore comments: same line, with ids, next line, whole file
+ok 140 - ignore comments: same line, with ids, next line, whole file
+  ---
+  duration_ms: 0.481403
+  type: 'test'
+  ...
+# Subtest: cli: --fail-on without a value, with =, bogus, and unknown --only
+ok 141 - cli: --fail-on without a value, with =, bogus, and unknown --only
+  ---
+  duration_ms: 245.182718
+  type: 'test'
+  ...
+# Subtest: cli: missing path, empty folder and unsupported files exit 2 with a message and no stack trace
+ok 142 - cli: missing path, empty folder and unsupported files exit 2 with a message and no stack trace
+  ---
+  duration_ms: 98.730075
+  type: 'test'
+  ...
+# Subtest: cli: snapshot with no browser or a bad url says so
+ok 143 - cli: snapshot with no browser or a bad url says so
+  ---
+  duration_ms: 28.780355
+  type: 'test'
+  ...
+# Subtest: docs mention exactly the implemented rule ids
+ok 144 - docs mention exactly the implemented rule ids
+  ---
+  duration_ms: 0.373674
+  type: 'test'
+  ...
+# Subtest: README states the real rule count and the real demo numbers
+ok 145 - README states the real rule count and the real demo numbers
+  ---
+  duration_ms: 90.913477
+  type: 'test'
+  ...
+# Subtest: the skill folder is a current copy of the sources
+ok 146 - the skill folder is a current copy of the sources
+  ---
+  duration_ms: 1.423591
+  type: 'test'
+  ...
+# Subtest: dogfood: the docs, roles and README pass their own scanner with zero findings
+ok 147 - dogfood: the docs, roles and README pass their own scanner with zero findings
+  ---
+  duration_ms: 9.302964
+  type: 'test'
+  ...
+# Subtest: handoff schema documents the fields the roles use
+ok 148 - handoff schema documents the fields the roles use
+  ---
+  duration_ms: 0.312072
+  type: 'test'
+  ...
+1..148
+# tests 148
+# suites 0
+# pass 148
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 815.179764

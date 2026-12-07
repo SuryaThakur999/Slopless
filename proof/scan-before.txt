@@ -1,0 +1,127 @@
+examples/before.html
+     8  high   UI01 hue-gradient: linear-gradient(135deg, #1a0b3b 0%, #3b1a7a 50%, #7a1a6b 100%)
+        fix: One neutral surface. Accent only where it carries meaning.
+     9  high   UI01 hue-gradient: radial-gradient(circle, #a855f7, #ec4899)
+        fix: One neutral surface. Accent only where it carries meaning.
+     9  medium UI04 blur-blob: blur(90px)
+        fix: Plain background, or one real product visual.
+    10  low    UI08 off-grid-spacing: padding: 22px 30px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    11  high   UI01 hue-gradient: linear-gradient(90deg, #a78bfa, #f472b6)
+        fix: One neutral surface. Accent only where it carries meaning.
+    11  high   UI02 gradient-text: -webkit-background-clip: text
+        fix: Solid primary text colour. Hierarchy from size, not paint.
+    11  high   UI02 gradient-text: background-clip: text
+        fix: Solid primary text colour. Hierarchy from size, not paint.
+    11  medium UI07 heavy-weight: font-weight: 900
+        fix: 400 to 500 for most text, 600 at most for rare emphasis. Size makes the hierarchy.
+    12  medium UI06 uppercase-tracked-label: { margin-left: 18px; color: #d9c7ff; text-decoration: none; text-transform: uppercase; le…
+        fix: Sentence case at normal or slightly open tracking.
+    12  low    UI08 off-grid-spacing: margin-left: 18px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    13  low    UI08 off-grid-spacing: padding: 90px 24px 70px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    14  high   UI03 colored-glow: box-shadow: 0 0 24px rgba(168,85,247,.8)
+        fix: Depth from surface steps and a hairline border. Neutral small shadows on light themes.
+    14  low    UI08 off-grid-spacing: padding: 7px 14px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    14  low    UI11 all-pills: border-radius: 9999px
+        fix: Radius by size: controls 8 to 10, cards 12 to 16. Not everything is a pill.
+    15  high   UI01 hue-gradient: linear-gradient(90deg, #fff, #c4b5fd, #f9a8d4)
+        fix: One neutral surface. Accent only where it carries meaning.
+    15  high   UI02 gradient-text: -webkit-background-clip: text
+        fix: Solid primary text colour. Hierarchy from size, not paint.
+    15  high   UI02 gradient-text: background-clip: text
+        fix: Solid primary text colour. Hierarchy from size, not paint.
+    15  medium UI07 heavy-weight: font-weight: 900
+        fix: 400 to 500 for most text, 600 at most for rare emphasis. Size makes the hierarchy.
+    15  low    UI08 off-grid-spacing: margin: 22px auto 14px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    16  low    UI08 off-grid-spacing: margin: 0 auto 30px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    17  high   UI01 hue-gradient: linear-gradient(90deg, #7c3aed, #db2777)
+        fix: One neutral surface. Accent only where it carries meaning.
+    17  high   UI03 colored-glow: box-shadow: 0 0 30px rgba(219,39,119,.7)
+        fix: Depth from surface steps and a hairline border. Neutral small shadows on light themes.
+    17  medium UI07 heavy-weight: font-weight: 800
+        fix: 400 to 500 for most text, 600 at most for rare emphasis. Size makes the hierarchy.
+    17  low    UI08 off-grid-spacing: padding: 14px 26px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    17  low    UI08 off-grid-spacing: margin: 0 6px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    17  low    UI11 all-pills: border-radius: 9999px
+        fix: Radius by size: controls 8 to 10, cards 12 to 16. Not everything is a pill.
+    19  low    UI08 off-grid-spacing: margin-top: 38px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    19  low    UI09 decorative-pulse: animation: pulse 2s infinite
+        fix: Static. Motion only when it explains a change.
+    19  medium UI17 no-reduced-motion: animation: pulse 2s infinite;
+        fix: Add @media (prefers-reduced-motion: reduce) that turns animations off, or use motion-reduce: classes.
+    20  low    UI08 off-grid-spacing: gap: 18px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    20  low    UI08 off-grid-spacing: padding: 0 30px 70px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    21  high   UI03 colored-glow: box-shadow: 0 0 20px rgba(124,58,237,.6)
+        fix: Depth from surface steps and a hairline border. Neutral small shadows on light themes.
+    21  low    UI08 off-grid-spacing: padding: 22px 22px 22px 22px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    21  low    UI08 off-grid-spacing: margin-top: 13px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    21  low    UI11 all-pills: border-radius: 9999px
+        fix: Radius by size: controls 8 to 10, cards 12 to 16. Not everything is a pill.
+    22  medium UI07 heavy-weight: font-weight: 800
+        fix: 400 to 500 for most text, 600 at most for rare emphasis. Size makes the hierarchy.
+    22  low    UI08 off-grid-spacing: margin: 0 0 7px
+        fix: Use a multiple of 4 (a 2px nudge inside small controls is fine).
+    23  medium UI06 uppercase-tracked-label: { font-size: 12px; text-transform: uppercase; letter-spacing: 0.2em; color: #c4b5fd; }
+        fix: Sentence case at normal or slightly open tracking.
+    28  medium UI05 emoji-as-icon: Breadline ✨
+        fix: One line-icon set, or nothing. A small status dot for categories.
+    30  medium UI05 emoji-as-icon: ✨ Introducing Breadline 2.0 🚀
+        fix: One line-icon set, or nothing. A small status dot for categories.
+    30  medium UI10 hero-pill-badge: ✨ Introducing Breadline 2.0 🚀
+        fix: Remove it, or make it a quiet text link if the news is real.
+    31  high   CP01 hype-words: Supercharge your bakery workflow with AI-powered magic! [supercharge]
+        fix: Say what the thing does, with a fact.
+    31  medium CP06 exclamation: Supercharge your bakery workflow with AI-powered magic!
+        fix: Plain statement.
+    32  high   CP01 hype-words: Unlock seamless, effortless route planning — it's not just a tool, it… [seamless]
+        fix: Say what the thing does, with a fact.
+    32  low    CP10 em-dash: Unlock seamless, effortless route planning — it's not just a tool, it's a game-changing p…
+        fix: Comma, period or parentheses.
+    32  medium CP11 binary-contrast: Unlock seamless, effortless route planning — it's not just a tool, it's a game-changing p…
+        fix: State Y directly.
+    33  medium CP06 exclamation: Get started!
+        fix: Plain statement.
+    34  high   CP08 unverifiable-claim: Trusted by 10,000+ bakeries and 10x faster deliveries
+        fix: Ask if it is real. If yes make it specific and sourced. If not, remove it.
+    37  medium CP06 exclamation: 🚚 Welcome back, Sam! 👋
+        fix: Plain statement.
+    37  medium CP06 exclamation: Revenue: $123,456 this month!!
+        fix: Plain statement.
+    37  medium CP09 placeholder-data: Revenue: $123,456 this month!!
+        fix: Plausible numbers and names, or the real ones.
+    37  medium UI05 emoji-as-icon: 🚚 Welcome back, Sam! 👋
+        fix: One line-icon set, or nothing. A small status dot for categories.
+    38  high   CP01 hype-words: 📈 Seamless routing. [seamless]
+        fix: Say what the thing does, with a fact.
+    38  high   CP01 hype-words: Our robust platform empowers teams to leverage insights, highlighting… [empower]
+        fix: Say what the thing does, with a fact.
+    38  low    CP12 superficial-ing: Our robust platform empowers teams to leverage insights, highlighting the importance of t…
+        fix: Say the concrete consequence.
+    38  low    CP14 label-period: 📈 Seamless routing.
+        fix: Drop the period. Only multi-sentence paragraphs keep them.
+    38  medium UI05 emoji-as-icon: 📈 Seamless routing.
+        fix: One line-icon set, or nothing. A small status dot for categories.
+    39  medium CP02 throat-clearing: In conclusion, it's worth noting that the truth is nobody talks about… [it's worth notin…
+        fix: Delete it and state the point.
+    39  medium CP03 faux-insight: In conclusion, it's worth noting that the truth is nobody talks about… [nobody talks abo…
+        fix: Make the claim stand without the setup.
+    39  medium CP09 placeholder-data: 💰 John Doe says
+        fix: Plausible numbers and names, or the real ones.
+    39  low    CP13 recap-ending: In conclusion, it's worth noting that the truth is nobody talks about this.
+        fix: End on the last concrete point or a next action.
+    39  medium UI05 emoji-as-icon: 💰 John Doe says
+        fix: One line-icon set, or nothing. A small status dot for categories.
+
+slopless: 62 findings (17 high, 23 medium, 22 low), score 119

@@ -1,0 +1,17 @@
+name: Slopless
+description: Scan UI code and copy for AI-slop patterns and fail the check above a severity.
+inputs:
+  path:
+    description: File or folder to scan
+    default: .
+  fail-on:
+    description: Lowest severity that fails the job (high, medium, low)
+    default: high
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 20
+    - shell: bash
+      run: node "${{ github.action_path }}/bin/slopless.mjs" scan "${{ inputs.path }}" --fail-on "${{ inputs.fail-on }}"

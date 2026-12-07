@@ -1,0 +1,38 @@
+{
+  "name": "slopless",
+  "version": "1.1.0",
+  "description": "Find and remove the usual tells of AI-generated UI and copy. A scanner, five agent roles and a checklist that work in any coding agent or CI.",
+  "type": "module",
+  "bin": {
+    "slopless": "bin/slopless.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "scan": "node bin/slopless.mjs scan",
+    "demo": "node bin/slopless.mjs compare examples/before.html examples/after.html",
+    "dogfood": "node bin/slopless.mjs scan skill agents references README.md --fail-on low",
+    "build:skill": "node scripts/build-skill.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai-slop",
+    "design-review",
+    "copy-editing",
+    "agent-skill",
+    "linter",
+    "ui",
+    "writing"
+  ],
+  "author": "Surya Thakur",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SuryaThakur999/slopless.git"
+  },
+  "homepage": "https://github.com/SuryaThakur999/slopless#readme",
+  "bugs": {
+    "url": "https://github.com/SuryaThakur999/slopless/issues"
+  }
+}

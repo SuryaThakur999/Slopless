@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breadline | Route planner for bakeries</title>
+<style>
+  body { margin: 0; font-family: Inter, sans-serif; background: linear-gradient(135deg, #1a0b3b 0%, #3b1a7a 50%, #7a1a6b 100%); color: #f4eaff; }
+  .blob { position: absolute; top: -80px; right: -60px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, #a855f7, #ec4899); filter: blur(90px); opacity: .6; }
+  header { display: flex; justify-content: space-between; padding: 22px 30px; position: relative; }
+  .logo { font-weight: 900; font-size: 22px; background: linear-gradient(90deg, #a78bfa, #f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  nav a { margin-left: 18px; color: #d9c7ff; text-decoration: none; text-transform: uppercase; letter-spacing: 0.14em; font-size: 12px; }
+  .hero { text-align: center; padding: 90px 24px 70px; position: relative; }
+  .badge { display: inline-block; padding: 7px 14px; border-radius: 9999px; background: rgba(168,85,247,.25); border: 1px solid #c084fc; box-shadow: 0 0 24px rgba(168,85,247,.8); font-size: 13px; }
+  h1 { font-size: 58px; font-weight: 900; margin: 22px auto 14px; max-width: 760px; background: linear-gradient(90deg, #fff, #c4b5fd, #f9a8d4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { max-width: 620px; margin: 0 auto 30px; font-size: 19px; color: #e0d4ff; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 9999px; margin: 0 6px; font-weight: 800; color: #fff; background: linear-gradient(90deg, #7c3aed, #db2777); box-shadow: 0 0 30px rgba(219,39,119,.7); }
+  .btn.alt { background: transparent; border: 1px solid #c084fc; box-shadow: none; }
+  .trust { margin-top: 38px; font-size: 14px; color: #cdb8ff; animation: pulse 2s infinite; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 0 30px 70px; position: relative; }
+  .card { padding: 22px 22px 22px 22px; margin-top: 13px; border-radius: 9999px; background: rgba(255,255,255,.07); border: 1px solid #a78bfa; box-shadow: 0 0 20px rgba(124,58,237,.6); border-radius: 9999px; }
+  .card h3 { font-weight: 800; margin: 0 0 7px; }
+  .stat { font-size: 12px; text-transform: uppercase; letter-spacing: 0.2em; color: #c4b5fd; }
+</style>
+</head>
+<body>
+<div class="blob"></div>
+<header><div class="logo">Breadline ✨</div><nav><a>Features</a><a>Pricing</a><a>Log in</a></nav></header>
+<section class="hero">
+  <span class="badge">✨ Introducing Breadline 2.0 🚀</span>
+  <h1>Supercharge your bakery workflow with AI-powered magic!</h1>
+  <p class="sub">Unlock seamless, effortless route planning — it's not just a tool, it's a game-changing paradigm shift for modern bakeries.</p>
+  <a class="btn">Get started!</a><a class="btn alt">Book a demo</a><a class="btn alt">Watch video</a>
+  <div class="trust">Trusted by 10,000+ bakeries and 10x faster deliveries</div>
+</section>
+<section class="cards">
+  <div class="card"><div class="stat">Deliveries today</div><h3>🚚 Welcome back, Sam! 👋</h3><p>Revenue: $123,456 this month!!</p></div>
+  <div class="card"><div class="stat">Routes saved</div><h3>📈 Seamless routing.</h3><p>Our robust platform empowers teams to leverage insights, highlighting the importance of timing.</p></div>
+  <div class="card"><div class="stat">Customer love</div><h3>💰 John Doe says</h3><p>In conclusion, it's worth noting that the truth is nobody talks about this.</p></div>
+</section>
+</body>
+</html>

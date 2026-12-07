@@ -1,0 +1,19 @@
+name: slopless
+on: [push, pull_request]
+jobs:
+  test-and-scan:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "${{ matrix.node }}" }
+      - run: npm test
+      - name: The clean example must pass at every severity
+        run: node bin/slopless.mjs scan examples/after.html examples/after.md --fail-on low
+      - name: Dogfood, the docs and roles must pass their own scanner
+        run: node bin/slopless.mjs scan skill agents references README.md --fail-on low
+      - name: The slop example must fail (proves the scanner still bites)
+        run: "! node bin/slopless.mjs scan examples/before.html --fail-on high"
