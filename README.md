@@ -19,9 +19,9 @@
 <p align="center"><sub><a href="#quick-start">Quick start</a> · <a href="#how-it-works">How it works</a> · <a href="#showcase">Showcase</a> · <a href="#two-honest-things-up-front">Honest limits</a> · <a href="#let-claude-do-it">Let Claude do it</a> · <a href="#install-the-skill">Install</a> · <a href="#the-five-roles">Roles</a> · <a href="#what-it-catches">What it catches</a> · <a href="#license">License</a></sub></p>
 
 <p align="center">
-  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-before-after.gif" alt="Siesta homestay website: a typical AI first draft, then the live site" width="100%" /></a>
+  <a href="assets/siesta-dimensions.mp4"><img src="assets/siesta-dimensions.gif" alt="Siesta Homestay website walkthrough with pixel-dimension overlays on page elements" width="100%" /></a>
 </p>
-<p align="center"><sub><em>my own homestay site: a typical AI first draft, then the live site. Click for the 16-second 1080p video.</em></sub></p>
+<p align="center"><sub><em>My Siesta Homestay site, with on-screen pixel dimensions for key elements. Click for the 15-second screen recording. This is a measurement walkthrough, not a redesign comparison.</em></sub></p>
 
 
 Slopless is three things in one folder:
@@ -89,12 +89,40 @@ The after text is written for a made-up example. In a real run the agents never 
 
 ## Showcase
 
-### A real site
+### My site: annotated measurements and clean views
 
-The film at the top is my own homestay site. The left side is a typical AI first draft: purple gradient, "Welcome to", emoji-style icon cards, invented testimonials. I rebuilt it from the site's real photos because the original first draft was not archived. The right side is the live site at siesta-shimla-views.surge.sh. Click it for the 16-second, 1080p video.
+The top video is a screen recording of my Siesta Homestay site. It shows the same live page first with dimension overlays and then in clean views. It is not a before-and-after redesign. The stills below are frames from that recording, paired as measurement overlay vs clean view so the figures are readable without playing the video.
+
+| Measurement overlay | Clean view from the same recording |
+|---|---|
+| ![Hero area with dimension overlays](assets/siesta-dimensions-hero-annotated.png) | ![Hero area without measurement overlays](assets/siesta-dimensions-hero-clean.png) |
+| ![Room cards with measurement overlays](assets/siesta-dimensions-room-cards-annotated.png) | ![Room cards without measurement overlays](assets/siesta-dimensions-room-cards-clean.png) |
+| ![Room details with measurement overlays](assets/siesta-dimensions-room-details-annotated.png) | ![Room details without measurement overlays](assets/siesta-dimensions-room-details-clean.png) |
+| ![Booking section with measurement overlays](assets/siesta-dimensions-booking-annotated.png) | ![Booking section without measurement overlays](assets/siesta-dimensions-booking-clean.png) |
+
+### Dimensions visible in the video
+
+These are the pixel labels shown on screen in the recording, not measurements independently taken from the live page. The label refers to the element outlined in that frame.
+
+| Element outlined in the recording | On-screen label |
+|---|---:|
+| "Siesta" heading | 968 × 46 px |
+| Hero image mosaic | 1040 × 320 px |
+| Introductory text block | 340 × 26 px |
+| Room-card images, first pair | 424 × 330 px and 423 × 330 px |
+| Gallery image, shown with different selected panels | 650 × 360 px |
+| Room-detail panels, pair | 368 × 398 px and 367 × 398 px |
+| Room detail panel | 670 × 508 px |
+| Booking form | 1207 × 390 px |
+| Check-in date field | 380 × 40 px |
+| Booking controls + CTA block | 533 × 105 px |
+The supplied video is 1152 × 720 pixels at 60 fps and about 15 seconds long. The static images are representative frames extracted from it. They show which element the overlay labels refer to; they are not claims that every page state has the same dimensions.
+
+
+The earlier before-and-after video remains in the repo as a separate example. It shows a typical AI first draft alongside the live site and should not be confused with this dimensions walkthrough.
 
 <p align="center">
-  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-poster.png" alt="Siesta hero, AI first draft on the left and the live site on the right" width="70%" /></a>
+  <a href="assets/siesta-before-after.mp4"><img src="assets/siesta-poster.png" alt="Siesta site, AI first draft compared with the live site, from the earlier separate video" width="70%" /></a>
 </p>
 
 ### Scanner demo on a made-up page
